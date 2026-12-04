@@ -1,0 +1,23 @@
+{
+  "company": "Geev",
+  "scope": "paywall",
+  "flows": [
+    { "channel": "Meta", "hook": "J’adore chiner… mais sans dépenser un centime 😍", "headline": "Get the best furniture near you, 24h before everyone", "paywall_opens_on": "Canapé Poltronesofà", "note": "7 days free" },
+    { "channel": "Meta", "hook": "En tant que prof des écoles, je récupère des livres sur GEEV 📚", "headline": "Get the best books near you, 24h before everyone", "paywall_opens_on": "Contes féeriques et merveilleux", "note": "7 days free" },
+    { "channel": "Meta", "hook": "Avec deux enfants, la maison se remplit vite…", "headline": "Kids grow fast. Get their next size first.", "paywall_opens_on": "Couches de nuit taille 5", "note": "7 days free" }
+  ],
+  "prices": { "yearly": "€39.99", "monthly": "€9.99", "per_month": "€3.33", "trial": "7 days", "source": "French App Store in-app purchases; your Geev+ paywall" },
+  "today": { "text": "every install meets the same “On vous offre la 1ère semaine !”", "source": "audit_frames" },
+  "paywall": { "headline_today": "On vous offre la 1ère semaine !", "uses_answers": false },
+  "proof": ["4.8/5 · Over 100,000 reviews", "Avec Geev+, je réalise plus de 100€ d’économies par mois !"],
+  "rebuild": "It now opens on a listing from what they came for and the 24-hour head start Geev+ gives on it",
+  "ideas": [
+    "Name what they came for in the headline",
+    "Put the month beside the year, and show the year at €3.33 a month",
+    "Move 4.8/5 and Camille up next to the plans",
+    "Open on a listing from their category, with the 24-hour head start on it",
+    "Order your table by what they do on Geev"
+  ],
+  "build": "b1",
+  "date": "2026-12"
+}
